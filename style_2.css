@@ -1,0 +1,57 @@
+/* Veltrion Motors palette: navy, electric blue, glow cyan, chrome silver */
+
+body {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 16px;
+    background: #0a1424;
+    color: #c3cbd6;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+u { text-decoration: none; }
+
+h1 {
+    text-align: center;
+    color: #eef2f7;
+    border-bottom: 3px solid #2f7bff;
+}
+
+h2 {
+    color: #eef2f7;
+    border-left: 6px solid #2f7bff;
+    padding-left: 12px;
+}
+
+h3 { color: #4fc3ff; }
+
+p {
+    background: #12213a;
+    padding: 14px 18px;
+    border-radius: 10px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 18px rgba(47, 123, 255, 0.4);
+}
+
+hr {
+    width: 100%;
+    border: none;
+    height: 3px;
+    background: #2f7bff;
+}
+
+a {
+    color: #eef2f7;
+    background: #2f7bff;
+    padding: 10px 24px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+a:hover { background: #4fc3ff; }
